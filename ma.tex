@@ -92,7 +92,7 @@ This paper describes a lab experiment conducted by Michael Christie, Brandon Ma,
 %The current column width is \the\columnwidth
 
 \section{Introduction}
-Projectile motion is the movement of an object through air when only gravity is taken into account. During the Renaissance period, the Italian Mathematician Niccol\`{o} Tartaglia aimed to find the precise angle of a cannonball's trajectory in order to find the maximum range of the projectile. This study aims to confirm the accuracy of Tartaglia's hypothesis by launching a steel marble from 13 points at varying angles and averaged the range over three trials to determine the optimally efficient angle to obtain the maximum height and displacement. 
+Projectile motion is the movement of an object through air when only gravity is taken into account. During the Renaissance period, the Italian Mathematician Niccol\`{o} Tartaglia aimed to find the precise angle of a cannonball's trajectory in order to find the maximum range of the projectile \cite{tartaglia1537nova}. This study aims to confirm the accuracy of Tartaglia's hypothesis by launching a steel marble from 13 points at varying angles and averaged the range over three trials to determine the optimally efficient angle to obtain the maximum height and displacement. 
 
 
 
@@ -152,7 +152,7 @@ To start the actual firing of the cannon, we lined the cannon up on angles chose
 \section{Results}
 The horizontal distance of the steel projectile was recorded across 13 distinct launch angles ranging from \ang{0} to \ang{90}$0^\circ$ to $90^\circ$. The calculated $R^2$ value for \cref{eq:range} is 0.98, indicating a strong correlation that fits the data obtained. The results were analyzed by comparing the average horizontal range at each launch angle. According to the theoretical model, the horizontal range depends on both the horizontal component of the initial velocity and the time the marble remains in the air. As the launch angle increases, the initial vertical velocity increases while the horizontal component decreases. These competing effects influence the total horizontal displacement of the marble. \textbf{But $R^2$ is a correlation coefficient for a linear regression and eq 7 is nonlinear? WTF}
 
-The marble reaches its maximum range at angle \ang{37.5}, differing from Tartaglia's initial theory of a \ang{45} ideal angle. This inconsistency suggests that the experimental conditions may have influenced the observed trajectory.  Potential contributing factors which could be accountable for these differences include variations in the initial launch velocity, measurement uncertainty, air resistance, and friction or inconsistencies within the launching mechanisms. It is important to note that these differences could effect the maximum height as well.
+The marble reaches its maximum range at angle \ang{37.5}, differing from Tartaglia's initial theory of a \ang{45} ideal angle \cite{tartaglia1537nova}. This inconsistency suggests that the experimental conditions may have influenced the observed trajectory.  Potential contributing factors which could be accountable for these differences include variations in the initial launch velocity, measurement uncertainty, air resistance, and friction or inconsistencies within the launching mechanisms. It is important to note that these differences could effect the maximum height as well.
 \begin{figure}
 \begin{center}
 \includegraphics[width=0.5\columnwidth]{figures/ExperimentalGraph.png}
@@ -195,7 +195,7 @@ All of our raw data are available at \url{https://www.desmos.com/calculator/oozj
 
 
 \section{Discussion}
-Tartaglia's original theory states that \ang{45} was the angle that yielded the maximum possible range which would be true in standard 2D kinematics where the cannonball was launched. Tartaglia believed projectile motion occurred in 3 distinct stages: Violent motion, where the initial velocity when a cannonball is launched causes the cannonball to travel in a straight line; Mixed motion, where the projectile curves and slows due to gravity taking effect; and natural motion, where horizontal velocity nears zero and the full force of gravity takes effect, dropping straight down \cite{tartaglia:1537}. 
+Tartaglia's original theory states that \ang{45} was the angle that yielded the maximum possible range which would be true in standard 2D kinematics where the cannonball was launched. Tartaglia believed projectile motion occurred in 3 distinct stages: Violent motion, where the initial velocity when a cannonball is launched causes the cannonball to travel in a straight line; Mixed motion, where the projectile curves and slows due to gravity taking effect; and natural motion, where horizontal velocity nears zero and the full force of gravity takes effect, dropping straight down \cite{tartaglia1537nova}. 
 
 The goal of this experiment was to test Tartaglia's theory on projectile motion and to see how changing the angle of the marble launcher would affect the maximum distance traveled. Based on our data in the table and \cref{eq:range}, the data shows a graph similar shape to Tartaglia's equation:
 \begin{figure}
@@ -233,9 +233,9 @@ We thank several anonymous reviewers for comments that improved the manuscript. 
 
 
 
-\bibliography{ma.bib}
+\bibliography{tartaglia.bib}
 %References
-[1] N. Tartaglia. "La seconda parte del libro della Nova Scientia"  Nova Scientia (Stefano dei Nicolini da Sabbio, Venice, 1537). 
+%[1] N. Tartaglia. "La seconda parte del libro della Nova Scientia"  Nova Scientia (Stefano dei Nicolini da Sabbio, Venice, 1537). 
 
 %P.A. Tipler and G. Mosca. Physics for Scientists and Engineers, 5th ed. (W H Freeman and Company, New York, 2004).
 %
