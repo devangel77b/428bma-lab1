@@ -38,7 +38,7 @@ pdfauthor={Brandon Ma, Michael Christie, Vedant Umesh}, % full author list here
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[RE,RO]{J S\&E \textbf{3}, xx--xx (2027)} % FOR EDITOR ONLY
+\fancyhead[RE,RO]{J S\&E \textbf{3}, 20--22 (2027)} % FOR EDITOR ONLY
 \fancyhead[LO]{Ma \emph{et al}} % if many authors
 %\fancyhead[LO]{John and Dee} % if short enough to list all authors
 \fancyhead[LE]{Projectile motion in relation to angle} % full or short title depending on what fits
@@ -47,14 +47,14 @@ pdfauthor={Brandon Ma, Michael Christie, Vedant Umesh}, % full author list here
 \fancyfoot[C]{\thepage}
 \fancypagestyle{mytitlepage}{
 \fancyhf{}
-\fancyhead[C]{Journal of Science \& Engineering \textbf{3}, xx--xx (2027)} % FOR EDITOR ONLY
+\fancyhead[C]{Journal of Science \& Engineering \textbf{3}, 20--22 (2027)} % FOR EDITOR ONLY
 \fancyfoot[C]{\thepage}
 \fancyfoot[L]{\scriptsize\copyright\ 2027 J S\&E \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC-BY-NC 4.0}}
 }
 
 
 \begin{document}
-\setcounter{page}{14} % FOR EDITOR USE ONLY
+\setcounter{page}{20} % FOR EDITOR USE ONLY
 %\linenumbers % FOR EDITOR USE ONLY
 
 % AUTHORS EDIT THIS PART
@@ -75,7 +75,7 @@ pdfauthor={Brandon Ma, Michael Christie, Vedant Umesh}, % full author list here
 
 % AUTHORS PUT YOUR MANUSCRIPT IN BELOW HERE
 \begin{abstract}
-This paper describes a lab experiment conducted by Michael Christie, Brandon Ma, and Vedant Umesh about Niccolò Tartaglia's study of projectile motion and the trajectory of cannonballs. Over the course of three trials, we collected data on the ranges of the marble's landing point and created a graph that represented the motion of the marble. This experiment aimed to prove whether or not Tartaglia's theory was accurate, and to find the ideal angle to maximize the range of the marble. We found that the ideal angle to shoot from is approximately 38 degrees.
+This paper describes a lab experiment conducted by Michael Christie, Brandon Ma, and Vedant Umesh about Niccol\`{o} Tartaglia's study of projectile motion and the trajectory of cannonballs. Over the course of three trials, we collected data on the ranges of the marble's landing point and created a graph that represented the motion of the marble. This experiment aimed to prove whether or not Tartaglia's theory was accurate, and to find the ideal angle to maximize the range of the marble. We found that the ideal angle to shoot from is approximately \ang{38}.
 
 %\vspace{1em} % Add space before DOI
 %\noindent DOI: \href{https://doi.org/10.64804/xxxxxx}{10.64808/xxxxxx}
@@ -92,69 +92,78 @@ This paper describes a lab experiment conducted by Michael Christie, Brandon Ma,
 %The current column width is \the\columnwidth
 
 \section{Introduction}
-Projectile motion is the movement of an object through air when only gravity is taken into account. During the Renaissance period, the Italian Mathematician Niccolò Tartaglia aimed to find the precise angle of a cannonball's trajectory in order to find the maximum range of the projectile. This study aims to confirm the accuracy of Tartaglia's hypothesis by launching a steel marble from 13 points at varying angles and averaged the range over 3 trials to determine the optimally efficient angle to obtain the maximum height and displacement. 
+Projectile motion is the movement of an object through air when only gravity is taken into account. During the Renaissance period, the Italian Mathematician Niccol\`{o} Tartaglia aimed to find the precise angle of a cannonball's trajectory in order to find the maximum range of the projectile. This study aims to confirm the accuracy of Tartaglia's hypothesis by launching a steel marble from 13 points at varying angles and averaged the range over three trials to determine the optimally efficient angle to obtain the maximum height and displacement. 
 
 
 
 The vertical acceleration of the cannonball can be represented by the equation: 
 \begin{equation}
-a = -g
+a(t) = -g
 \end{equation}
 We found the equations for velocity and position by finding the integrals of acceleration:
 \begin{equation}
-v= -gt+v_0
+v(t) = -g t + v_0
 \end{equation}
 \begin{equation}
-y= -\frac12gt^2+v_0t+y_0
+y(t) = -\frac{1}{2} g t^2 + v_0 t + y_0
 \end{equation}
-Since the cannon is positioned with an angle theta, we know the initial vertical velocity is:
+Since the cannon is positioned with an angle $\theta$, we know the initial vertical velocity is:
 \begin{equation}
-v_y=v_0sin\theta
+v_{y0} = v_0 \sin\theta
 \end{equation}
-Which gives us a final equation that can model the vertical position of the cannonball:
+which gives us a final equation that can model the vertical position of the cannonball:
 \begin{equation}
-y= -\frac12gt^2+v_0sin\theta t+0.2
+y(t) = -\frac{1}{2} g t^2 + v_0 \sin\theta t + 0.2
 \end{equation}
-We averaged our initial height was 20 centimeters since we measured relative to the table. To find the farthest it traveled, we find the factors of the position equation using the quadratic formula, and plug it into the x position:
-
+We averaged our initial height was \qty{20}{\centi\meter} since we measured relative to the table. To find the farthest it traveled, we find the factors of the position equation using the quadratic formula, and plug it into the $x$ position:
 \begin{equation}
-x = (v\cos\theta)t
+x(t) = (v\cos\theta) t
 \end{equation}
-
 \begin{equation}
 R = (v\cos\theta)\frac{(-v\sin\theta\pm\sqrt{(v\sin\theta)^2-4(-\frac{1}{2}g)(y_0)}}{2(-\frac{1}{2}g)}
+\label{eq:range}
 \end{equation}
+By evaluating experimental landing positions compared to \cref{eq:range}, this study examines whether experimental outcomes align with theoretical ballistic models and identifies the launch angle that produces the maximum range for an elevated launch.
 
 
 
-By evaluating experimental landing positions compared to Equation (7), this study examines whether experimental outcomes align with theoretical ballistic models and identifies the launch angle that produces the maximum range for an elevated launch.
+
+
 
 
 
 
 \section{Methods and materials}
-In this experiment, we set up a marble cannon (PASCO  ME-6825 mini launcher, Amazon.com) on the edge of a table and measured the distance of how far a 16 mm O.D stainless steel marble (ZY steel ball, Amazon.com) was shot at different angles. To set up our cannon, our group secured a metal bracket to a lab table using a c-clamp. We made sure to orient the bracket so that part of it was sticking straight up and had a hole in it so that we could attach the cannon. We then used a bolt and a nut attached to the cannon to attach the cannon to the part of the bracket sticking up. We made sure to tighten the bolt a significant amount to ensure that the cannon would not move when firing. We then placed 2 meter sticks next to the cannon in order to measure the distance of the marble. The meter sticks were aligned to start at the tip of the cannon when at 0°. We then lined up 6 sheets of paper next to the meter sticks. These will be used to measure where the ball lands after being fired. In order to create the marks on the paper, we used a black expo marker to draw on the marble so that when it hits the paper it leaves a black mark that we can then measure using the meter sticks. We also taped down the sticks and papers to ensure that they don’t slide around and create inconsistent measurements.
+In this experiment, we set up a marble cannon (PASCO  ME-6825 mini launcher, Amazon.com) on the edge of a table and measured the distance of how far a \qty{16}{\milli\meter} OD stainless steel marble (ZY steel ball, Amazon.com) was shot at different angles. To set up our cannon, our group secured a metal bracket to a lab table using a C-clamp. We made sure to orient the bracket so that part of it was sticking straight up and had a hole in it so that we could attach the cannon. We then used a bolt and a nut attached to the cannon to attach the cannon to the part of the bracket sticking up. We made sure to tighten the bolt a significant amount to ensure that the cannon would not move when firing. We then placed two meter sticks next to the cannon in order to measure the distance of the marble. The meter sticks were aligned to start at the tip of the cannon when at \ang{0}. We then lined up six sheets of paper next to the meter sticks. These will be used to measure where the ball lands after being fired. In order to create the marks on the paper, we used a black expo marker to draw on the marble so that when it hits the paper it leaves a black mark that we can then measure using the meter sticks. We also taped down the sticks and papers to ensure that they don’t slide around and create inconsistent measurements.
+
+To start the actual firing of the cannon, we lined the cannon up on angles chosen using the 13 point system used by Tartaglia. These angles include \qtylist{0;7.5;15;22.5}{\degree} etc. all the way up to \ang{90}. We fired at each angle $n=3$ replicate times to ensure that our data lined up and is not skewed by any confounding variables. We also took turns checking the angles to ensure that none of us measured a wrong angle or were slightly off. Finally, after each firing, we measured and recorded the distance of the dot it made on the paper using the meter sticks to find the distance the ball traveled after being fired. 
 
 
 
-	To start the actual firing of the cannon, we lined the cannon up on angles chosen using the 13 point system used by Tartaglia. These angles include 0, 7.5, 15, 22.5, etc. all the way up to 90. We fired at each angle 3 times to ensure that our data lined up and is not skewed by any confounding variables. We also took turns checking the angles to ensure that none of us measured a wrong angle or were slightly off. Finally, after each firing, we measured and recorded the distance of the dot it made on the paper using the meter sticks to find the distance the ball traveled after being fired. 
+
+
+
+
+
+
 
 
         
 \section{Results}
+The horizontal distance of the steel projectile was recorded across 13 distinct launch angles ranging from \ang{0} to \ang{90}$0^\circ$ to $90^\circ$. The calculated $R^2$ value for \cref{eq:range} is 0.98, indicating a strong correlation that fits the data obtained. The results were analyzed by comparing the average horizontal range at each launch angle. According to the theoretical model, the horizontal range depends on both the horizontal component of the initial velocity and the time the marble remains in the air. As the launch angle increases, the initial vertical velocity increases while the horizontal component decreases. These competing effects influence the total horizontal displacement of the marble. \textbf{But $R^2$ is a correlation coefficient for a linear regression and eq 7 is nonlinear? WTF}
 
-The horizontal distance of the steel projectile was recorded across 13 distinct launch angles ranging from $0^\circ$ to $90^\circ$. The calculated $R^2$ value for Equation (7) is 0.98, indicating a strong correlation that fits the data obtained. The results were analyzed by comparing the average horizontal range at each launch angle. According to the theoretical model, the horizontal range depends on both the horizontal component of the initial velocity and the time the marble remains in the air. As the launch angle increases, the initial vertical velocity increases while the horizontal component decreases. These competing effects influence the total horizontal displacement of the marble.
-
-The marble reaches its maximum range at angle $37.5^\circ$, differing from Tartaglia's initial theory of a $45^\circ$ ideal angle. This inconsistency suggests that the experimental conditions may have influenced the observed trajectory.  Potential contributing factors which could be accountable for these differences include variations in the initial launch velocity, measurement uncertainty, air resistance, and friction or inconsistencies within the launching mechanisms. It is important to note that these differences could effect the maximum height as well.
+The marble reaches its maximum range at angle \ang{37.5}, differing from Tartaglia's initial theory of a \ang{45} ideal angle. This inconsistency suggests that the experimental conditions may have influenced the observed trajectory.  Potential contributing factors which could be accountable for these differences include variations in the initial launch velocity, measurement uncertainty, air resistance, and friction or inconsistencies within the launching mechanisms. It is important to note that these differences could effect the maximum height as well.
 \begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{figures/ExperimentalGraph.png}
-    \caption{Graph of Equation (7) based on experimental data}
-    \label{fig:placeholder}
+\begin{center}
+\includegraphics[width=0.5\columnwidth]{figures/ExperimentalGraph.png}
+\end{center}
+\caption{Graph of \cref{eq:range} based on experimental data}
+\label{fig:placeholder}
 \end{figure}
-\begin{table}[ht]
-\centering
+
+\begin{table}
 \caption{Measurements for different angles with standard deviations}
+\begin{center}
 \begin{tabular}{|c|c|c|c|c|}
 \hline
 $\theta$ & Trial 1 & Trial 2 & Trial 3 & Standard Deviation \\ \hline
@@ -172,40 +181,55 @@ $\theta$ & Trial 1 & Trial 2 & Trial 3 & Standard Deviation \\ \hline
 82.5 & 0.245 & 0.335 & 0.265 & 0.046 \\ \hline
 90   & 0.000 & 0.000 & 0.000 & 0.000 \\ \hline
 \end{tabular}
+\end{center}
 \end{table}
     
-All of our raw data are available at https://www.desmos.com/calculator/oozjwesvjy
+All of our raw data are available at \url{https://www.desmos.com/calculator/oozjwesvjy}
+
+
+
+
+
+
+
+
+
 \section{Discussion}
+Tartaglia's original theory states that \ang{45} was the angle that yielded the maximum possible range which would be true in standard 2D kinematics where the cannonball was launched. Tartaglia believed projectile motion occurred in 3 distinct stages: Violent motion, where the initial velocity when a cannonball is launched causes the cannonball to travel in a straight line; Mixed motion, where the projectile curves and slows due to gravity taking effect; and natural motion, where horizontal velocity nears zero and the full force of gravity takes effect, dropping straight down \cite{tartaglia:1537}. 
 
-Tartaglia's original theory states that $45^\circ$ was the angle that yielded the maximum possible range which would be true in standard 2D kinematics where the cannonball was launched. Tartaglia believed projectile motion occurred in 3 distinct stages: Violent motion, where the initial velocity when a cannonball is launched causes the cannonball to travel in a straight line; Mixed motion, where the projectile curves and slows due to gravity taking effect; and natural motion, where velocity nears 0 and the full force of gravity takes effect, dropping straight down [1]. 
-
-The goal of this experiment was to test Tartaglia's theory on projectile motion and to see how changing the angle of the marble launcher would affect the maximum distance traveled. Based on our data in the table and Equation (7), the data shows a graph similar shape to Tartaglia's equation:
+The goal of this experiment was to test Tartaglia's theory on projectile motion and to see how changing the angle of the marble launcher would affect the maximum distance traveled. Based on our data in the table and \cref{eq:range}, the data shows a graph similar shape to Tartaglia's equation:
 \begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{figures/TartagliaGraph.png}
-    \caption{Graph of Equation (8) based on Tartaglia's calculations}
-    \label{fig:placeholder}
+\begin{center}
+\includegraphics[width=0.5\columnwidth]{figures/TartagliaGraph.png}
+\end{center}
+\caption{Graph of \cref{eq:8} based on Tartaglia's calculations}
+\label{fig:placeholder}
 \end{figure}
 \begin{equation}
 R = \frac{v_0^2 \sin 2\theta}{g}
+\label{eq:8}
 \end{equation}
-Comparing the Equation (7) to the Equation (8) nets very similar results showing upward opening graphs since gravity was acting on the beginning launch velocity. Our graph netted a $R^2 = 0.961$, which shows a strong, quadratic relationship between the angle of the marble launcher and the distance traveled. Using the vertex formula ($x = -b / 2a$) on Equation (3), the maximum range occurred at $38.9^\circ$ with an estimated range of $1.22\text{ m}$, which was close to the longest experimental range of $1.21\text{ m}$ with an angle $37.5^\circ$.
+Comparing \cref{eq:range} to the \cref{eq:8} nets very similar results showing upward opening graphs since gravity was acting on the beginning launch velocity. Our graph netted a $R^2 = 0.961$, which shows a strong, quadratic relationship between the angle of the marble launcher and the distance traveled. Using the vertex formula ($x = -b / 2a$) on Equation (3), the maximum range occurred at \ang{38.9} with an estimated range of \qty{1.22}{\meter}, which was close to the longest experimental range of \qty{1.21}{\meter} with an angle \ang{37.5}.
 
-The most favorable angle ended up shifting down to $38^\circ$ since the launcher was above the table $\Delta y < 0$. This is apparent as from the trials we conducted in $0^\circ$ where the marble travelled 0.56m after falling to the table. In these elevated or launches above the table, angles under $45^\circ$ are optimal as it would increase the horizontal velocity $v_{0x} = v_0\cos\theta$, and the gravity would give the marble the flight time to hit the table.But at $90^\circ$, the range was 0m as expected.
+The most favorable angle ended up shifting down to \ang{38} since the launcher was above the table $\Delta y < 0$. This is apparent as from the trials we conducted in \ang{0} where the marble travelled \qty{0.56}{\meter} after falling to the table. In these elevated or launches above the table, angles under \ang{45} are optimal as it would increase the horizontal velocity $v_{0x} = v_0\cos\theta$, and the gravity would give the marble the flight time to hit the table.But at \ang{90}, the range was \qty{0}{\meter} as expected.
 
-Calculating the $R^2$ value of Equation (8) gave us 0.77, which is noticably less accurate than Equation (7). Comparing these 2 values allows us to disprove Tartaglia's hypothesis. 
+Calculating the $R^2$ value of \cref{eq:8} gave us 0.77, which is noticably less accurate than \cref{eq:range}. Comparing these two values allows us to disprove Tartaglia's hypothesis. \textbf{$R^2$ tells you nothing about if a model is ``accurate''??'}
 
-For Equation (8), Although the value of $R^2$ was 0.96, there were definitely sources of error when we ran our three trials. First, The spring inside the launcher that released the marble did not have the same muzzle velocity across three trials through all the angles. Second, the act of simply eyeballing where the marble landed even after using marker to mark the paper could lead to some uncertainty of about ±1 cm. Finally, the recoil of the launcher might have lead the base of the launcher's angle to slightly turn leading to small differences in the marble's distance. This could have been a potential source of error as to why the graph in desmos doesn't exactly match the y intercept of the experimental data.
+For \cref{eq:8}, although the value of $R^2$ was 0.96, there were definitely sources of error when we ran our three trials. First, The spring inside the launcher that released the marble did not have the same muzzle velocity across three trials through all the angles. Second, the act of simply eyeballing where the marble landed even after using marker to mark the paper could lead to some uncertainty of about \qty{\pm 1}{\centi\meter}. Finally, the recoil of the launcher might have lead the base of the launcher's angle to slightly turn leading to small differences in the marble's distance. This could have been a potential source of error as to why the graph in desmos doesn't exactly match the y intercept of the experimental data.
 
-If we were running the experiment again, we would probably set up a platform for the marble to land at the exact same height from which the launcher was so that there is zero change in the value of y so it is constant and it does not introduce other sources of error. Doing so would isolate the ground projectile motion calculation so that we could more accurately test Tartaglia's prediction of $45^\circ$.
+If we were running the experiment again, we would probably set up a platform for the marble to land at the exact same height from which the launcher was so that there is zero change in the value of y so it is constant and it does not introduce other sources of error. Doing so would isolate the ground projectile motion calculation so that we could more accurately test Tartaglia's prediction of \ang{45}.
 
 
 
-% References – Do not spend too much time trying to perfectly format per MLA or whatever because journals often have their own preferred formats; as long as you have author, title, journal, year, volume, page number it will be findable. Peer reviewed journals or published work only; Food Girl’s Blog is not a peer reviewed journal; Wikipedia is not a peer reviewed journal; Webster’s Dictionary is not necessary in a scientific journal article. If I find fake references your paper will be rejected. 
+
+
 
 
 \section{Acknowledgements}
 We thank several anonymous reviewers for comments that improved the manuscript. BM wrote the Introduction, Abstract, and Results, and made the table and figures. MC wrote the Methods and Materials. VU wrote the Discussion. We all helped revise each other's parts.
+
+
+
 
 
 
